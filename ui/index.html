@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Among Us Mod Loader</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="bg" class="bg" aria-hidden="true"></div>
+<div class="tint" aria-hidden="true"></div>
+<div id="busy" class="busy" hidden><div></div></div>
+
+<div class="app">
+  <aside class="side">
+    <div class="logo">
+      <div class="mark" aria-hidden="true">M</div>
+      <div><div class="logo-name">Mod Loader</div><div class="m" id="ver">v2.0.0</div></div>
+    </div>
+    <nav class="navs" aria-label="Sections">
+      <button class="nav on" data-view="mods" aria-current="page">Mods</button>
+      <button class="nav" data-view="presets">Presets</button>
+      <button class="nav" data-view="updates">Updates <span class="bdg" id="updBadge" hidden>0</span></button>
+      <button class="nav" data-view="backups">Backups</button>
+      <button class="nav" data-view="settings">Settings</button>
+    </nav>
+    <div class="prof">
+      <div class="cap">PROFILE</div>
+      <div class="prof-path" id="profPath">No profile chosen</div>
+    </div>
+  </aside>
+  <main class="main" id="main" tabindex="-1"></main>
+</div>
+
+<div id="toasts" class="toasts" aria-live="polite"></div>
+
+<dialog id="dlg">
+  <form method="dialog" id="dlgForm">
+    <h2 id="dlgTitle"></h2>
+    <div id="dlgBody"></div>
+    <div class="btns end">
+      <button type="button" class="btn" id="dlgCancel">Cancel</button>
+      <button type="submit" value="ok" class="btn pri" id="dlgOk">OK</button>
+    </div>
+  </form>
+</dialog>
+
+<script src="app.js"></script>
+</body>
+</html>
